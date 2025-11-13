@@ -2,10 +2,10 @@
 
 El proyecto incluye pruebas unitarias para:
 
-✓ Modelo Cancion  
-✓ Modelo Usuario  
-✓ GestorCanciones  
-✓ ServicioMusica  
+* Modelo Cancion  
+* Modelo Usuario  
+* GestorCanciones  
+* ServicioMusica  
 
 Cada prueba sigue la estructura AAA:
 - Arrange
