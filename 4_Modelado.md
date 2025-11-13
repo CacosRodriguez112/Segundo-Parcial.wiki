@@ -27,4 +27,4 @@ ServicioMusica
 + RegistrarUsuario()
 + BuscarUsuario()
 
-<img width="1055" height="659" alt="image" src="https://github.com/user-attachments/assets/ae635b50-5af5-4d69-a8e7-d51205aed3e6" />
+<img width="1282" height="503" alt="image" src="https://github.com/user-attachments/assets/da1c470f-d485-454c-b024-76c16b445e9f" />
