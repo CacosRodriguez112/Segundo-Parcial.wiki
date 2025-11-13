@@ -6,5 +6,5 @@ El proyecto fue desarrollado con:
 - **Framework:** .NET 8
 - **IDE:** Visual Studio 2022
 - **Control de versiones:** Git & GitHub
-- **Pruebas unitarias:** xUnit
-- **Diagramas:** Draw.io / Excalidraw (opcional)
+- **Pruebas unitarias:** xUnit Como en la Práctica 2
+- **Diagramas:** Miro
